@@ -1,0 +1,1 @@
+Paciente: juan | Diagnostico: covid19 | Certeza: 135.0% | Fecha: date(2026,5,7,17,50,56.529699087142944,18000,Hora est. Pacífico, Sudamérica,false)
